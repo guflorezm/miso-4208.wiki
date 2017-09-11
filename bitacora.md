@@ -1,6 +1,6 @@
 # Esta es la pagina de Bitacora
 
-Caso de Prueba 1
+# Caso de Prueba 1
 # DESCRIPCIÓN
 <table>
 <tr>
