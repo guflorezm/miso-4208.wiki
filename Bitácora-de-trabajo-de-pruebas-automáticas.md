@@ -5,7 +5,7 @@ El objetivo de esta bitácora es el de servir como un registro del trabajo reali
 - Gerson Florez:  
 Es un ingeniero de sistemas
 - Camilo Forero:  
-Es un ingeniero de sistemas
+Es un ingeniero electrico, con 7 años de experiencia en desarrollo de software para web.
 - Sergio Bravo:  
 Es un ingeniero mecatrónico, que se desempeña en el desarrollo de aplicaciones móviles para plataforma iOS.
 
