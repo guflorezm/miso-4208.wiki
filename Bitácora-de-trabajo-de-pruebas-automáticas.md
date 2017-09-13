@@ -67,3 +67,4 @@ Para la realización de las pruebas se hará uso de:
 - Xcode v8.3.2.
 - Android Studio v2.3.
 - Nightwatch.
+- WebdriverIO
