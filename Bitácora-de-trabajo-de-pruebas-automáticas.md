@@ -58,19 +58,3 @@ Es una aplicación Open Source que permite crear y enviar facturas, administrar 
 Web
 ### Código Fuente:
 https://github.com/vteams/open-source-billing
-# Caso de Prueba 1
-# DESCRIPCIÓN
-<table>
-<tr>
-<td>ID</td><td>1</td>
-</tr>
-<tr>
-<td>Titulo</td><td>Añadir un nuevo vehículo y seleccionar el color.</td>
-</tr>
-<tr>
-<td></td>Proposito<td>Tener un nuevo vehículo para agregar datos y poder posteriormente generar reportes</td>
-</tr>
-<tr>
-<td>Resultado esperado</td><td>Registro del nuevo vehículo sin errores</td>
-</tr>
-</table>
