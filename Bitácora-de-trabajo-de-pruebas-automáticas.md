@@ -6,7 +6,8 @@
   * [Glucosio](#glucosio)
   * [Car Report](#car-report)
   * [Mantis](#mantis)
-  * [Open Source Billing:](#open-source-billing-)
+  * [Open Source Billing](#open-source-billing-)
+  * [Herramientas](#herramientas)
 # General
 El objetivo de esta bitácora es el de servir como un registro del trabajo realizado durante la materia de MISO 4208.
 
