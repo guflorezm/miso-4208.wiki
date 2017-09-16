@@ -60,7 +60,10 @@ Web
 ### Código Fuente:
 https://github.com/vteams/open-source-billing
 
-Para instalarla siga los pasos de instalación descritos en la pagina de github 
+Para instalarla siga los pasos de instalación descritos en la pagina de github. Al finalizar los pasos de instalación
+tenga en cuenta lo siguiente, debe renombrar los archivos development.rb.copy y test.rb.copy por development.rb y test.rb respectivamente como se observa en la figura a continuación 
+
+ 
 
 # Herramientas
 El monitoreo de las pruebas, quién la realizó, el resultado que se obtuvo, qué se esperaba y qué se encontró, entre otros elementos, será registrado en este [documento](https://docs.google.com/spreadsheets/d/1hUNszF5HgN1uk1yPxDR3hWWFXvyU19vg0f9jVHM-OpU/edit?usp=sharing).
