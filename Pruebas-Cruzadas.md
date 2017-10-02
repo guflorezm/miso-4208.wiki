@@ -6,3 +6,9 @@ El código de la aplicación modificada se encuentra en el siguiente enlace: htt
 Para ingresar a ver el dashboard de la aplicación ir a la url (https://fabric.io/home) e ingresar con:
 Usuario: sd.bravo@uniandes.edu.co
 Password: Tabata1989
+
+# Quill - Android 
+Se hicieron pruebas de monkey test con Android Studio sobre la aplicacion y esta hizo crash a los 1035 y 1060 eventos
+
+https://github.com/guflorezm/miso-4208/blob/master/imagenes-repo/quill-monkeytest-1.gif
+
