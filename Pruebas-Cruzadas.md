@@ -10,5 +10,7 @@ Password: Tabata1989
 # Quill - Android 
 Se hicieron pruebas de monkey test con Android Studio sobre la aplicacion y esta hizo crash a los 1035 y 1060 eventos
 
-https://github.com/guflorezm/miso-4208/blob/master/imagenes-repo/quill-monkeytest-1.gif
+![Primer Monkey Test](https://github.com/guflorezm/miso-4208/blob/master/imagenes-repo/quill-monkeytest-1.gif)
+
+![Segundo Monkey Test](https://github.com/guflorezm/miso-4208/blob/master/imagenes-repo/quill-monkeytest-2.gif)
 
